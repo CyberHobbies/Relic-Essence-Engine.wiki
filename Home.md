@@ -1,7 +1,5 @@
 Welcome to the Relic-Essence-Engine wiki!
 
-
-[text](url)
-
+[[Relic File Types]]
 [[Relic Chunky File Format]]
 
